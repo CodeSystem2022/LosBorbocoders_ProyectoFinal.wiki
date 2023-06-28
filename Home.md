@@ -24,7 +24,7 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 
 
-<h4>1.Registro de usuarios:</h4>
+<h4>1.Registro de usuarios</h4>
 
 <p>- Tiene una función que solicita al usuario un nombre, un email y un password. </p>
 
@@ -35,14 +35,14 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 <p>- Existe una tabla para almacenar los usuarios.<p>
 
 
-<h4>2.Autenticación:</h4> 
+<h4>2.Autenticación</h4> 
 
 <p>- Hay una función que solicita al usuario datos de login (user y password). </p>
   
 <p>- Comprueba si los datos ingresados coinciden con los almacenados en la base de datos y permita el acceso si la autenticación es exitosa. </p>
 
 
-<h4>3.Saldo de la cuenta:</h4> 
+<h4>3.Saldo de la cuenta</h4> 
 
 <p>- Hay una función que recupera y muestra el saldo actual del usuario.  </p>
 
@@ -51,10 +51,11 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 <h4>4.Depósito</h4>
 
-<p>- Hay una función que solicita al usuario el monto a depositar y actualiza el saldo en la base de datos sumando el del deposito. </p>
+<p>- Hay una función que solicita al usuario el monto a depositar. </p>
+<p>- Ademas actualiza el saldo en la base de datos sumando el del deposito. </p>
 
 
-<h4>5.Retiro:</h4>
+<h4>5.Retiro</h4>
 
 <p>- Hay una función que solicita al usuario el monto a retirar que además verifique si el saldo disponible es suficiente para realizar el retiro.  </p>
 <p>- En tal caso que se actualiza el saldo en la base restando el monto retirado. </p>
