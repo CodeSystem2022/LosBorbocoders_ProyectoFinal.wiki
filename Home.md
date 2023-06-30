@@ -117,10 +117,13 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 <p>El status se refiere al estado actual de un issue, pull request u otro elemento dentro de un proyecto. Proporciona información sobre el estado actual del elemento y su progreso.
 
-El estado de un issue o pull request puede ser representado por diferentes etiquetas o categorías que indican su estado actual. Algunos ejemplos comunes de estados incluyen:
--To do
-- In progress
-- Done</p>
+El estado de un issue o pull request puede ser representado por diferentes etiquetas o categorías que indican su estado actual. Algunos ejemplos comunes de estados incluyen:</p>
+     <ul>
+        <li>To Do</li>
+        <li>In Progress</li>
+        <li>Done</li>
+      
+    </ul>
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/9bb858ba-1289-452d-8921-8b9119e21bdb)
 
@@ -128,6 +131,12 @@ El estado de un issue o pull request puede ser representado por diferentes etiqu
 <p>Esta etiqueta dice el repositorio que corresponde a la issue. Los repositorios son fundamentales para la colaboración y el desarrollo de proyectos de software. Proporcionan un entorno centralizado para el almacenamiento de código fuente, el seguimiento de cambios y la colaboración entre los miembros del equipo.</p>
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/b10f2535-dbcc-41cb-b4e8-5ac098a72b0a)
+
+<h4>Comentario</h4>
+<p>Los comentarios en las issues permiten a los colaboradores del proyecto a compartir sus opiniones, sugerencias, soluciones o cualquier otra información relevante relacionada con el problema en cuestión</p>
+
+ ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/a913861d-0236-4cc2-a89a-a5116a0d785f)
+
 
 
 <h3>Reuniones y Roles</h3>
