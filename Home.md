@@ -19,6 +19,7 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 * [Matias Didzius](https://github.com/Matias-99)
 * [Augusto Britos](https://github.com/agusb95)
 
+##### SCRUM MASTER : Augusto Britos
 
 <h2>¿Qué contiene la Virtual Wallet?</h2>
 
