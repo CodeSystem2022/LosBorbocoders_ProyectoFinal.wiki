@@ -113,7 +113,7 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/13875c4f-500d-4f8d-bb77-7609e840a2ec)
 
-<h4>Status/h4>
+<h4>Status</h4>
 
 <p>El status se refiere al estado actual de un issue, pull request u otro elemento dentro de un proyecto. Proporciona información sobre el estado actual del elemento y su progreso.
 
@@ -122,8 +122,7 @@ El estado de un issue o pull request puede ser representado por diferentes etiqu
         <li>To Do</li>
         <li>In Progress</li>
         <li>Done</li>
-      
-    </ul>
+      </ul>
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/9bb858ba-1289-452d-8921-8b9119e21bdb)
 
