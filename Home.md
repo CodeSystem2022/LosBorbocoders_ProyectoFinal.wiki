@@ -87,6 +87,38 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/edae2e7c-08fe-498e-9f1e-859b8a026a9a)
 
+<h2>Issues</h2>
+
+<h4>Título</h4>
+<p>Las tareas tienen un título que indica la acción a realizar</p>
+![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/d3fe2aca-00d0-4fec-9320-a2b4f46eaddf)
+
+<h4>Assigned</h4>
+<p>La función "assigned" se refiere a la asignación de un issue o una tarea específica a un colaborador del proyecto.Cuando un issue está asignado a alguien, esa persona es notificada de su asignación y se le considera responsable de abordar y resolver el problema. Esto ayuda a organizar y distribuir las tareas entre los miembros del equipo y facilita el seguimiento del progreso del proyecto.</p>
+![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/40df7ea6-f963-4ea1-8632-d5569e108e70)
+
+<h4>Label</h4>
+<p>Las labels se representan como etiquetas de texto que se asignan a los elementos para proporcionar información adicional sobre ellos. Estas etiquetas suelen tener colores asociados, lo que facilita la identificación visual rápida de la categoría</p>
+![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/2f8ad0f8-422e-485a-af8a-c606eb560caa)
+
+<h4>Milestone</h4>
+<p>Un milestone se utiliza para agrupar un conjunto de tareas o problemas relacionados que deben completarse en un período de tiempo determinado o como parte de una meta específica. Representa un punto de referencia o un hito importante en el progreso del proyecto.</p>
+![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/13875c4f-500d-4f8d-bb77-7609e840a2ec)
+
+<h4>Status/h4>
+<p>El status se refiere al estado actual de un issue, pull request u otro elemento dentro de un proyecto. Proporciona información sobre el estado actual del elemento y su progreso.
+
+El estado de un issue o pull request puede ser representado por diferentes etiquetas o categorías que indican su estado actual. Algunos ejemplos comunes de estados incluyen:
+-To do
+- In progress
+- Done</p>
+![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/9bb858ba-1289-452d-8921-8b9119e21bdb)
+
+<h4>Repository</h4>
+<p>Esta etiqueta dice el repositorio que corresponde a la issue. Los repositorios son fundamentales para la colaboración y el desarrollo de proyectos de software. Proporcionan un entorno centralizado para el almacenamiento de código fuente, el seguimiento de cambios y la colaboración entre los miembros del equipo.</p>
+![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/b10f2535-dbcc-41cb-b4e8-5ac098a72b0a)
+
+
 <h4>Reuniones y Roles</h4>
 
 <p>Además de la organización de tareas en GitHub Projects, también llevamos a cabo reuniones periódicas para mantenernos actualizados y abordar cualquier problema o impedimento. Estas son algunas de las prácticas y roles que hemos adoptado:</p>
