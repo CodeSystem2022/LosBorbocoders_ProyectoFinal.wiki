@@ -61,7 +61,7 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 <p>- En tal caso que se actualiza el saldo en la base restando el monto retirado. </p>
 
 
-<h4>Metodología de Trabajo</4>
+<h2>Metodología de Trabajo</h2>
 
 <p>En nuestro proyecto, hemos adoptado el modelo de trabajo Scrum y utilizamos la funcionalidad de GitHub Projects para organizar nuestras tareas. Hemos creado tres columnas principales en nuestro tablero de proyecto: "To Do", "Progress" y "Done". </p>
 
