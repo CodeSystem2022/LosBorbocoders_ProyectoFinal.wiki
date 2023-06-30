@@ -60,13 +60,6 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 <p>- Hay una función que solicita al usuario el monto a retirar que además verifique si el saldo disponible es suficiente para realizar el retiro.  </p>
 <p>- En tal caso que se actualiza el saldo en la base restando el monto retirado. </p>
 
-¡Por supuesto! Aquí tienes un ejemplo de cómo podrías estructurar una wiki en GitHub que indique el modelo de trabajo Scrum para un proyecto universitario, utilizando los campos "To Do", "Progress" y "Done" en GitHub Projects:
-
-## Modelo de Trabajo Scrum para Proyecto Universitario
-
-### Descripción
-
-El modelo de trabajo Scrum es un enfoque ágil utilizado en la gestión de proyectos, especialmente en entornos donde los requisitos pueden cambiar con frecuencia. Este modelo se basa en la colaboración, la transparencia y la adaptabilidad, lo que lo hace adecuado para proyectos universitarios donde los equipos enfrentan desafíos y plazos ajustados.
 
 <h4>Metodología de Trabajo</4>
 
