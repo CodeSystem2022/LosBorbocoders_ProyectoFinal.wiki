@@ -68,7 +68,7 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 <h5>To Do</h5>
 
-<p>En la columna "To Do", listamos todas las tareas pendientes que deben abordarse durante el proyecto. Estas tareas se derivan del Product Backlog, que es una lista priorizada de elementos de trabajo definidos en colaboración con el cliente o el profesor del curso.</p>
+<p>En la columna "To Do", listamos todas las tareas pendientes que deben abordarse durante el proyecto. Estas tareas se derivan del Product Backlog, que es una lista priorizada de elementos de trabajo definidos.</p>
 
 <p>Cada tarea en la columna "To Do" se representa mediante un issue en GitHub, que contiene información relevante sobre la tarea, como una descripción detallada, criterios de aceptación y asignación a un miembro del equipo.</p>
 
