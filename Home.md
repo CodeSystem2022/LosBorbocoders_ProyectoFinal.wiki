@@ -96,9 +96,9 @@ PostgreSQL es una base de datos relacional que permite crear, gestionar y consul
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/d3fe2aca-00d0-4fec-9320-a2b4f46eaddf)
 
-<h4>Assigned</h4>
+<h4>Assignees</h4>
 
-<p>La función "assigned" se refiere a la asignación de un issue o una tarea específica a un colaborador del proyecto.Cuando un issue está asignado a alguien, esa persona es notificada de su asignación y se le considera responsable de abordar y resolver el problema. Esto ayuda a organizar y distribuir las tareas entre los miembros del equipo y facilita el seguimiento del progreso del proyecto.</p>
+<p>La función assignees se refiere a la asignación de un issue o una tarea específica a un colaborador del proyecto.Cuando un issue está asignado a alguien, esa persona es notificada de su asignación y se le considera responsable de abordar y resolver el problema. Esto ayuda a organizar y distribuir las tareas entre los miembros del equipo y facilita el seguimiento del progreso del proyecto.</p>
 
 ![image](https://github.com/CodeSystem2022/LosBorbocoders_ProyectoFinal/assets/80652770/40df7ea6-f963-4ea1-8632-d5569e108e70)
 
